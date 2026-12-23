@@ -21,7 +21,7 @@
     "@sentry/cloudflare": "^11.10.0",
     "better-auth": "^1.7.17",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.7.4",
+    "hono": "^4.13.26",
     "postgres": "^3.4.9"
   },
   "devDependencies": {
